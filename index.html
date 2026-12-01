@@ -302,6 +302,91 @@
 
         <p>Send photos, describe the project, and let us help you find the smartest path forward.</p>
 
+<!-- Formspree Estimate Request Form -->
+
+<form action="https://formspree.io/f/YOUR_FORM_ID"
+      method="POST"
+      class="au-estimate-form">
+
+  <div class="au-form-field">
+    <label for="au-name">Full Name *</label>
+    <input type="text" id="au-name" name="name"
+           autocomplete="name" required>
+  </div>
+
+  <div class="au-form-field">
+    <label for="au-company">Company or Organization</label>
+    <input type="text" id="au-company" name="company"
+           autocomplete="organization">
+  </div>
+
+  <div class="au-form-field">
+    <label for="au-email">Email Address *</label>
+    <input type="email" id="au-email" name="email"
+           autocomplete="email" required>
+  </div>
+
+  <div class="au-form-field">
+    <label for="au-phone">Phone Number</label>
+    <input type="tel" id="au-phone" name="phone"
+           autocomplete="tel">
+  </div>
+
+  <div class="au-form-field">
+    <label for="au-business">Business Area *</label>
+    <select id="au-business" name="business_area" required>
+      <option value="">Please select</option>
+      <option value="Medical">Medical</option>
+      <option value="Commercial">Commercial</option>
+      <option value="Residential">Residential</option>
+      <option value="Other">Other</option>
+    </select>
+  </div>
+
+  <div class="au-form-field">
+    <label for="au-service">Type of Service *</label>
+    <select id="au-service" name="service" required>
+      <option value="">Please select</option>
+      <option value="Reupholstery">Reupholstery</option>
+      <option value="Upholstery Repair">Upholstery Repair</option>
+      <option value="Upholstery Cleaning">Upholstery Cleaning</option>
+      <option value="Foam Replacement">Foam Replacement</option>
+      <option value="Other">Other</option>
+    </select>
+  </div>
+
+  <div class="au-form-field au-full-width">
+    <label for="au-location">Project Location *</label>
+    <input type="text" id="au-location" name="location"
+           placeholder="City or ZIP code" required>
+  </div>
+
+  <div class="au-form-field au-full-width">
+    <label for="au-message">Project Description *</label>
+    <textarea id="au-message" name="message" rows="5"
+              placeholder="Tell us about your upholstery project."
+              required></textarea>
+  </div>
+
+  <div class="au-consent au-full-width">
+    <input type="checkbox" id="au-consent"
+           name="consent" value="Agreed" required>
+    <label for="au-consent">
+      I agree to be contacted by Amazing Upholstery
+      regarding my request.
+    </label>
+  </div>
+
+  <div class="au-full-width">
+    <button type="submit" class="btn btn-primary au-submit">
+      Submit Estimate Request
+    </button>
+  </div>
+
+</form>
+
+<!-- End Formspree Estimate Request Form -->
+
         <div class="contact-actions">
 
           <a href="tel:9195905529" class="btn btn-primary">
