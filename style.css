@@ -601,3 +601,82 @@ a {
     gap: 10px;
   }
 }
+
+/* Estimate Request Form */
+
+.fs-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.fs-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.fs-label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.fs-input,
+.fs-select,
+.fs-textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #1f2937;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.fs-input:focus,
+.fs-select:focus,
+.fs-textarea:focus {
+    outline: 2px solid #64748b;
+    outline-offset: 2px;
+}
+
+.fs-textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.fs-field:has(.fs-textarea) {
+    grid-column: 1 / -1;
+}
+
+.fs-button-group {
+    grid-column: 1 / -1;
+}
+
+.fs-button-group button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.contact-actions {
+    margin-top: 25px;
+}
+
+/* Mobile Estimate Form */
+
+@media (max-width: 768px) {
+    .fs-form {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
+
