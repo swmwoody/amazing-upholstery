@@ -47,6 +47,9 @@ a {
   margin: 0 auto;
 }
 
+
+/* HEADER AND NAVIGATION */
+
 .site-header {
   position: sticky;
   top: 0;
@@ -98,13 +101,19 @@ a {
   margin-left: 4px;
 }
 
+
+/* BUTTONS */
+
 .btn {
   display: inline-block;
   padding: 14px 24px;
   border-radius: 10px;
   font-weight: 700;
   border: 2px solid transparent;
-  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+  transition: background-color 0.25s ease,
+              color 0.25s ease,
+              border-color 0.25s ease,
+              transform 0.25s ease;
 }
 
 .btn:hover {
@@ -129,6 +138,9 @@ a {
 .btn-secondary:hover {
   background: rgba(60, 111, 114, 0.08);
 }
+
+
+/* GENERAL WEBSITE SECTIONS */
 
 .section {
   padding: 92px 0;
@@ -178,8 +190,16 @@ a {
   color: #d5e1db;
 }
 
+
+/* HERO SECTION */
+
 .hero {
-  background: linear-gradient(135deg, #f7f3ed 0%, #ffffff 52%, #f2f5f6 100%);
+  background: linear-gradient(
+    135deg,
+    #f7f3ed 0%,
+    #ffffff 52%,
+    #f2f5f6 100%
+  );
   padding: 100px 0 82px;
 }
 
@@ -263,6 +283,9 @@ a {
   border-bottom: none;
 }
 
+
+/* TRUST STRIP */
+
 .trust-strip {
   background: var(--charcoal-soft);
   color: var(--white);
@@ -293,6 +316,9 @@ a {
   font-size: 0.95rem;
 }
 
+
+/* SERVICES SECTION */
+
 .service-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -305,7 +331,8 @@ a {
   border-radius: 18px;
   overflow: hidden;
   box-shadow: var(--shadow);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
 }
 
 .service-card:hover {
@@ -345,6 +372,9 @@ a {
   font-size: 0.98rem;
   line-height: 1.55;
 }
+
+
+/* WHY CHOOSE US SECTION */
 
 .brand-grid {
   display: grid;
@@ -387,6 +417,9 @@ a {
   color: rgba(255, 255, 255, 0.78);
 }
 
+
+/* PROCESS SECTION */
+
 .process-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -424,6 +457,9 @@ a {
 .process-card p {
   color: var(--muted);
 }
+
+
+/* SERVICE AREA SECTION */
 
 .areas-grid {
   display: grid;
@@ -474,6 +510,9 @@ a {
   color: rgba(255, 255, 255, 0.88);
 }
 
+
+/* ORIGINAL CONTACT SECTION */
+
 .contact-panel {
   background: var(--white);
   border: 1px solid var(--border);
@@ -508,6 +547,9 @@ a {
   font-size: 0.95rem;
 }
 
+
+/* ORIGINAL FOOTER */
+
 .site-footer {
   background: var(--charcoal);
   color: #d5dde1;
@@ -541,6 +583,9 @@ a {
 .footer-right a:hover {
   color: var(--white);
 }
+
+
+/* ORIGINAL RESPONSIVE WEBSITE DESIGN */
 
 @media (max-width: 1100px) {
 
@@ -611,8 +656,7 @@ a {
 
 
 /* =========================================
-   AMAZING UPHOLSTERY ESTIMATE FORM
-   Styles isolated to the contact form
+   AMAZING UPHOLSTERY ESTIMATE REQUEST FORM
    ========================================= */
 
 #contact .au-estimate-form {
@@ -644,6 +688,7 @@ a {
 #contact .au-form-field textarea {
   display: block;
   width: 100%;
+  min-width: 0;
   min-height: 48px;
   padding: 12px 14px;
   border: 1px solid var(--border);
@@ -653,6 +698,17 @@ a {
   font-family: inherit;
   font-size: 16px;
   box-sizing: border-box;
+}
+
+#contact .au-form-field select {
+  appearance: auto;
+  cursor: pointer;
+}
+
+#contact .au-form-field input::placeholder,
+#contact .au-form-field textarea::placeholder {
+  color: var(--muted);
+  opacity: 1;
 }
 
 #contact .au-form-field input:focus,
@@ -672,41 +728,262 @@ a {
   grid-column: 1 / -1;
 }
 
+
+/* =========================================
+   CONTACT FORM PRIVACY NOTICE
+   ========================================= */
+
+#contact .au-privacy-notice {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  text-align: left;
+  color: var(--text);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+#contact .au-privacy-notice strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+#contact .au-privacy-notice p {
+  max-width: none;
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+#contact .au-privacy-notice p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================
+   PRIVACY ACKNOWLEDGMENT CHECKBOX
+   ========================================= */
+
 #contact .au-consent {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
+  gap: 12px;
+  text-align: left;
   color: var(--muted);
   font-size: 0.9rem;
+  line-height: 1.6;
 }
 
-#contact .au-consent input {
+#contact .au-consent > div {
+  min-width: 0;
+}
+
+#contact .au-consent input[type="checkbox"] {
+  appearance: auto;
   width: 18px;
   height: 18px;
-  margin-top: 3px;
+  margin: 4px 0 0;
   flex-shrink: 0;
   accent-color: var(--teal);
   cursor: pointer;
 }
 
 #contact .au-consent label {
+  display: block;
   cursor: pointer;
+  color: var(--text);
 }
+
+#contact .au-consent a {
+  display: inline-block;
+  margin-top: 4px;
+  color: var(--teal);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+#contact .au-consent a:hover {
+  color: var(--teal-dark);
+}
+
+
+/* =========================================
+   ESTIMATE SUBMISSION BUTTON
+   ========================================= */
 
 #contact .au-submit {
   display: block;
   width: 100%;
+  padding: 16px 24px;
+  background: var(--teal);
+  color: var(--white);
+  border: 2px solid transparent;
+  border-radius: 10px;
   font-family: inherit;
   font-size: 1rem;
+  font-weight: 700;
   cursor: pointer;
+  transition: background-color 0.25s ease,
+              transform 0.25s ease;
 }
 
+#contact .au-submit:hover {
+  background: var(--teal-dark);
+  transform: translateY(-1px);
+}
+
+#contact .au-submit:focus-visible,
+#contact .au-consent input:focus-visible,
+#contact .au-consent a:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+
+/* =========================================
+   STANDALONE PRIVACY POLICY PAGE
+   ========================================= */
+
+.au-privacy-policy {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.au-privacy-policy .section-label {
+  color: var(--teal);
+  margin-bottom: 12px;
+}
+
+.au-privacy-policy h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  margin-bottom: 18px;
+  color: var(--charcoal);
+}
+
+.au-privacy-policy h2 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+  margin-top: 30px;
+  margin-bottom: 12px;
+  color: var(--charcoal);
+}
+
+.au-privacy-policy p {
+  margin-bottom: 16px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.au-privacy-policy ul {
+  padding-left: 24px;
+  margin-bottom: 20px;
+}
+
+.au-privacy-policy li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.au-privacy-policy a:not(.btn) {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.au-privacy-policy a:not(.btn):hover {
+  color: var(--teal-dark);
+}
+
+.au-privacy-policy .btn {
+  margin-top: 20px;
+}
+
+
+/* =========================================
+   FOOTER PRIVACY POLICY LINK
+   ========================================= */
+
+.site-footer a[href="privacy.html"] {
+  color: #d5dde1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-footer a[href="privacy.html"]:hover {
+  color: var(--white);
+}
+
+.site-footer a[href="privacy.html"]:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 4px;
+}
+
+
+/* =========================================
+   MOBILE CONTACT FORM AND PRIVACY PAGE
+   ========================================= */
+
 @media (max-width: 700px) {
+
   #contact .au-estimate-form {
     grid-template-columns: 1fr;
     gap: 16px;
+    margin: 24px auto;
   }
+
+  #contact .au-privacy-notice {
+    padding: 14px;
+    font-size: 0.85rem;
+  }
+
+  #contact .au-privacy-notice p {
+    font-size: 0.85rem;
+  }
+
+  #contact .au-consent {
+    gap: 10px;
+    font-size: 0.85rem;
+  }
+
+  #contact .au-submit {
+    padding: 14px 18px;
+  }
+
+  .au-privacy-policy {
+    padding: 24px;
+  }
+
+  .au-privacy-policy h1 {
+    font-size: 2rem;
+  }
+
+  .au-privacy-policy h2 {
+    font-size: 1.2rem;
+  }
+
+  .au-privacy-policy ul {
+    padding-left: 20px;
+  }
+
 }
 
-/* End Amazing Upholstery Estimate Form */
-
+/* END OF AMAZING UPHOLSTERY STYLESHEET */
